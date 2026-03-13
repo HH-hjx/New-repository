@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>2025年315晚会分析简报 | 专业展示</title>
+  <style>
+    :root{
+      --red:#b80000;
+      --dark:#2b0a0a;
+      --bg:#f7f7f7;
+      --card:#ffffff;
+      --border:#e1e1e1;
+      --muted:#6b6b6b;
+      --accent:#ffdfdf;
+    }
+    *{box-sizing:border-box;}
+    body{
+      margin:0; background:var(--bg); color:#111;
+      font-family:"Microsoft YaHei","PingFang SC",sans-serif;
+      line-height:1.7;
+    }
+    header{
+      background:var(--red);
+      color:#fff;
+      padding:26px 20px 30px;
+      text-align:center;
+      position:relative;
+    }
+    header h1{margin:0 0 6px; font-size:28px; font-weight:700;}
+    header p{margin:0; opacity:.95; font-size:15px;}
+    .brand{
+      position:absolute; top:12px; left:16px;
+      font-size:14px; font-weight:600;
+      background:#fff; color:var(--red);
+      padding:4px 10px; border-radius:6px;
+      box-shadow:0 2px 6px rgba(0,0,0,.12);
+    }
+    .container{max-width:1100px; margin:22px auto; padding:0 16px;}
+    .section-title{
+      margin:26px 0 10px;
+      font-size:20px; font-weight:700;
+      color:var(--red);
+      display:flex; align-items:center; gap:10px;
+    }
+    .section-title span{
+      width:6px; height:18px; background:var(--red);
+      display:inline-block;
+    }
+    .card{
+      background:var(--card);
+      border:1px solid var(--border);
+      border-radius:10px; padding:16px;
+      box-shadow:0 3px 10px rgba(0,0,0,.04);
+    }
+    .grid{display:grid; gap:14px;}
+    .grid-2{grid-template-columns:repeat(2,1fr);}
+    .grid-3{grid-template-columns:repeat(3,1fr);}
+    @media(max-width:900px){.grid-2,.grid-3{grid-template-columns:1fr;}}
+    .list{padding-left:18px; margin:8px 0;}
+    .muted{color:var(--muted);}
+    .tag{
+      background:var(--accent);
+      color:var(--red);
+      padding:2px 6px; border-radius:4px; font-size:12px;
+    }
+    .btn-group{display:flex; flex-wrap:wrap; gap:10px; margin:10px 0 16px;}
+    button{
+      border:1px solid var(--red);
+      background:#fff; color:var(--red);
+      padding:6px 12px; border-radius:6px;
+      cursor:pointer; font-weight:600;
+    }
+    button.active, button:hover{
+      background:var(--red); color:#fff;
+    }
+    .collapsible{cursor:pointer;}
+    .collapsible::after{
+      content:"点击展开/收起";
+      font-size:12px; margin-left:8px; color:#fff;
+      background:#9a0000; padding:2px 6px; border-radius:4px;
+    }
+    .hidden{display:none;}
+    footer{margin:30px 0 40px; text-align:center; color:var(--muted); font-size:13px;}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">红麦聚信编撰</div>
+    <h1>2025年“3·15”晚会分析简报</h1>
+    <p>共铸诚信 提振消费｜聚焦食品安全、公共安全、金融安全、数字经济</p>
+  </header>
+
+  <div class="container">
+    <!-- 互动筛选 -->
+    <div class="section-title"><span></span>快速筛选（互动）</div>
+    <div class="card">
+      <div class="btn-group">
+        <button class="filter-btn active" data-filter="all">全部主题</button>
+        <button class="filter-btn" data-filter="食品">食品安全</button>
+        <button class="filter-btn" data-filter="服务">服务行业</button>
+        <button class="filter-btn" data-filter="数字">数字经济</button>
+        <button class="filter-btn" data-filter="公共">公共安全</button>
+      </div>
+      <p class="muted">点击按钮快速定位相应类别内容。</p>
+    </div>
+
+    <!-- 概况 -->
+    <div class="section-title"><span></span>一、晚会概况</div>
+    <div class="card">
+      2025年央视“3·15”晚会第35届主题为“共铸诚信 提振消费”，由多个国家级部门联合主办，
+      对关乎民生的安全与诚信问题进行集中曝光。
+    </div>
+
+    <!-- 曝光主题 -->
+    <div class="section-title collapsible" onclick="toggleSection('exposure')"><span></span>二、曝光主题分析</div>
+    <div id="exposure" class="grid grid-2">
+      <div class="card item" data-type="食品">
+        <h3>卫生用品翻新黑产链 <span class="tag">食品/健康</span></h3>
+        <ul class="list">
+          <li>不合格卫生巾、婴儿纸尿裤翻新倒卖</li>
+          <li>一次性内裤不灭菌、徒手制作</li>
+        </ul>
+      </div>
+      <div class="card item" data-type="服务">
+        <h3>家电维修乱收费 <span class="tag">服务</span></h3>
+        <ul class="list">
+          <li>小病大修、收费不透明</li>
+          <li>平台监管缺失</li>
+        </ul>
+      </div>
+      <div class="card item" data-type="食品">
+        <h3>水产非法添加保水剂 <span class="tag">食品</span></h3>
+        <ul class="list">
+          <li>违规添加保水剂、包冰增重</li>
+        </ul>
+      </div>
+      <div class="card item" data-type="数字">
+        <h3>数字经济灰色产业链 <span class="tag">数字</span></h3>
+        <ul class="list">
+          <li>非法爬虫获取隐私数据</li>
+          <li>AI外呼骚扰、虚假抽奖</li>
+        </ul>
+      </div>
+      <div class="card item" data-type="公共">
+        <h3>非标电线电缆 <span class="tag">公共</span></h3>
+        <ul class="list">
+          <li>不符合国家标准，存在重大安全隐患</li>
+        </ul>
+      </div>
+      <div class="card item" data-type="食品">
+        <h3>餐饮行业卫生问题 <span class="tag">食品</span></h3>
+        <ul class="list">
+          <li>后厨苍蝇蟑螂，预制品无标识</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- 监管动作 -->
+    <div class="section-title collapsible" onclick="toggleSection('supervision')"><span></span>三、监管动作</div>
+    <div id="supervision" class="card">
+      国家市场监管总局、工信部连夜部署执法行动；多地对涉事企业查封、抽检、召回，形成高压态势。
+    </div>
+
+    <!-- 企业应对 -->
+    <div class="section-title collapsible" onclick="toggleSection('response')"><span></span>四、企业应对</div>
+    <div id="response" class="grid grid-3">
+      <div class="card">
+        <h3>积极整改型</h3>
+        <ul class="list">
+          <li>啄木鸟平台道歉并建立响应机制</li>
+          <li>杨铭宇黄焖鸡涉事门店关闭</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>澄清说明型</h3>
+        <ul class="list">
+          <li>护舒宝、苏菲、Babycare发布声明</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>配合调查型</h3>
+        <ul class="list">
+          <li>借贷宝、兑吧成立专项整改小组</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- 建议 -->
+    <div class="section-title"><span></span>五、综合分析与建议</div>
+    <div class="grid grid-2">
+      <div class="card">
+        <h3>行业趋势</h3>
+        <ul class="list">
+          <li>监管趋严、执法精准</li>
+          <li>消费者维权意识提升</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>企业建议</h3>
+        <ul class="list">
+          <li>健全质量管理体系</li>
+          <li>快速响应危机事件</li>
+        </ul>
+      </div>
+    </div>
+
+    <footer>© 2025 315晚会分析简报｜红麦聚信编撰</footer>
+  </div>
+
+  <script>
+    // 折叠/展开功能
+    function toggleSection(id){
+      const el=document.getElementById(id);
+      if(el.classList.contains("hidden")){
+        el.classList.remove("hidden");
+      }else{
+        el.classList.add("hidden");
+      }
+    }
+
+    // 筛选互动功能
+    const buttons=document.querySelectorAll(".filter-btn");
+    const items=document.querySelectorAll(".item");
+
+    buttons.forEach(btn=>{
+      btn.addEventListener("click",()=>{
+        buttons.forEach(b=>b.classList.remove("active"));
+        btn.classList.add("active");
+        const filter=btn.dataset.filter;
+        items.forEach(item=>{
+          if(filter==="all" || item.dataset.type===filter){
+            item.style.display="block";
+          }else{
+            item.style.display="none";
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>
